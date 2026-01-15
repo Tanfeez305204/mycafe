@@ -1,0 +1,105 @@
+.booking-page {
+  padding: 30px 20px;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  gap: 30px;
+}
+
+/* FORM */
+.booking-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.booking-form h2 {
+  margin-bottom: 20px;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.booking-form button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  background: #ff9800;
+  font-weight: bold;
+  cursor: pointer;
+ 
+}
+
+/* AVAILABILITY */
+.availability {
+  background: #fafafa;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.cabin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.cabin {
+  padding: 18px 0;
+  text-align: center;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.cabin.selected {
+  background: #ff9800;
+  color: black;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (min-width: 768px) {
+  .booking-page {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+/* -------- BOOKING STATUS CARDS -------- */
+
+.booking-card {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.booking-header {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.booking-header span {
+  color: #ff9800;
+}
+
+.booking-row {
+  font-size: 14px;
+  color: #444;
+}
+
+.booking-row strong {
+  font-weight: 600;
+}
