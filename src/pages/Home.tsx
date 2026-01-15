@@ -4,80 +4,94 @@ const Home = () => {
   return (
     <div className="home">
 
-      {/* HERO */}
+      {/* ================= HERO ================= */}
       <section className="hero">
+        <div className="hero-overlay" />
         <div className="hero-content">
-          <h1>Book Your Private Cafe Cabin</h1>
-          <p>
-            Perfect space for meetings, study, work or private moments —
-            book your cabin in seconds.
-          </p>
-          <button className="primary-btn">Book a Cabin</button>
+          <span className="hero-tag">Welcome!</span>
+          <h1>We serve the richest coffee<br />in the city!</h1>
+          <button className="primary-btn">Order Now</button>
         </div>
       </section>
 
-      {/* HOW IT WORKS */}
-      <section className="steps">
-        <h2>How It Works</h2>
-        <div className="step-grid">
-          <div className="step">Choose Cabin</div>
-          <div className="step">Select Time Slot</div>
-          <div className="step">Confirm Booking</div>
+      {/* ================= CATEGORIES ================= */}
+      <section className="categories">
+        <div className="cat">☕ Hot Coffee</div>
+        <div className="cat">🥤 Cold Coffee</div>
+        <div className="cat">🧁 Cup Coffee</div>
+        <div className="cat">🍰 Dessert</div>
+      </section>
+
+      {/* ================= SPECIAL COFFEE ================= */}
+      <section className="product-section">
+        <h2>Our Special Coffee</h2>
+        <div className="product-grid">
+          {[
+            ["Lungo Coffee", "₹199"],
+            ["Dalgona Coffee", "₹159"],
+            ["Iced Coffee", "₹149"],
+            ["Filter Coffee", "₹59"],
+          ].map(([name, price]) => (
+            <div className="product-card" key={name}>
+              <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" />
+              <h3>{name}</h3>
+              <p>{price}</p>
+              <button>Order Now</button>
+            </div>
+          ))}
         </div>
       </section>
 
-      {/* FEATURES */}
-      <section className="features">
-        <h2>Cabin Features</h2>
-        <div className="feature-grid">
-          <div className="feature-card">🔒 Private & Silent</div>
-          <div className="feature-card">📶 High Speed Wi-Fi</div>
-          <div className="feature-card">☕ Cafe Service</div>
-          <div className="feature-card">❄️ AC Environment</div>
+      {/* ================= DESSERT ================= */}
+      <section className="product-section">
+        <h2>Our Special Dessert</h2>
+        <div className="product-grid">
+          {[
+            ["Gulab Jamun", "₹199"],
+            ["Chocolate Tiramisu", "₹250"],
+            ["Churros", "₹170"],
+            ["Lamingtons", "₹280"],
+          ].map(([name, price]) => (
+            <div className="product-card" key={name}>
+              <img src="https://images.unsplash.com/photo-1601979031925-424e53b6caaa" />
+              <h3>{name}</h3>
+              <p>{price}</p>
+              <button>Order Now</button>
+            </div>
+          ))}
         </div>
       </section>
 
-      {/* 🍽️ FOOD MENU */}
-      <section className="menu">
-        <h2>Our Food Menu</h2>
+      {/* ================= BEANS CTA ================= */}
+      <section className="beans">
+        <h2>Check out our best coffee beans</h2>
+        <button className="primary-btn">Explore Products</button>
+      </section>
 
-        <div className="menu-grid">
-          <div className="menu-card">
-            <h3>Cappuccino <span>₹120</span></h3>
-            <p>Rich espresso with steamed milk and creamy foam.</p>
+      {/* ================= TESTIMONIALS ================= */}
+      <section className="testimonials">
+        <h2>Our Happy Customers</h2>
+        <div className="testimonial-grid">
+          <div className="testimonial">
+            ⭐⭐⭐⭐⭐
+            <p>Best coffee experience ever. Totally worth it!</p>
+            <strong>— Sam Williams</strong>
           </div>
-
-          <div className="menu-card">
-            <h3>Cold Coffee <span>₹150</span></h3>
-            <p>Chilled coffee blended with milk and ice.</p>
-          </div>
-
-          <div className="menu-card">
-            <h3>Veg Sandwich <span>₹90</span></h3>
-            <p>Fresh veggies with buttered bread, lightly grilled.</p>
-          </div>
-
-          <div className="menu-card">
-            <h3>Cheese Pasta <span>₹180</span></h3>
-            <p>Creamy cheese sauce with perfectly cooked pasta.</p>
-          </div>
-
-          <div className="menu-card">
-            <h3>French Fries <span>₹80</span></h3>
-            <p>Crispy golden fries served hot.</p>
-          </div>
-
-          <div className="menu-card">
-            <h3>Chocolate Brownie <span>₹110</span></h3>
-            <p>Soft chocolate brownie with rich cocoa taste.</p>
+          <div className="testimonial">
+            ⭐⭐⭐⭐⭐
+            <p>Amazing taste and cozy ambience.</p>
+            <strong>— Angela Gonzales</strong>
           </div>
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="cta">
-        <h2>Ready to Book Your Cabin?</h2>
-        <button className="primary-btn">Check Availability</button>
+      {/* ================= NEWSLETTER ================= */}
+      <section className="newsletter">
+        <h2>Join in and get 15% Off!</h2>
+        <div className="newsletter-box">
+          <input placeholder="Email address" />
+          <button>Subscribe</button>
+        </div>
       </section>
 
     </div>

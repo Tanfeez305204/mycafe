@@ -3,6 +3,14 @@
 @tailwind utilities;
 
 /* Global overrides */
-body {
-  @apply bg-gray-50 text-gray-900;
+* {
+  box-sizing: border-box;
 }
+
+html, body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
